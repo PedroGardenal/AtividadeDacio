@@ -1,0 +1,176 @@
+2025-09-04 20:05:24,251 - INFO - Iniciando teste CT_SD_001 - Login Válido SauceDemo
+2025-09-04 20:05:35,828 - INFO - Teste CT_SD_001 - SUCESSO: Login válido realizado com sucesso
+2025-09-04 20:05:40,492 - INFO - Iniciando teste CT_TI_001 - Login Válido TheInternet
+2025-09-04 20:05:44,512 - INFO - Teste CT_TI_001 - SUCESSO: Login válido realizado com sucesso
+2025-09-04 20:05:49,253 - INFO - Iniciando teste CT_OHRM_001 - Login Válido OrangeHRM
+2025-09-04 20:05:56,386 - INFO - Teste CT_OHRM_001 - SUCESSO: Login válido realizado com sucesso
+2025-09-04 20:06:01,255 - INFO - Iniciando teste CT_PTA_001 - Login Válido PracticeTestAutomation
+2025-09-04 20:06:43,601 - ERROR - Site não estava disponível: Message: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=133.0.6943.142)
+Stacktrace:
+	GetHandleVerifier [0x00007FF6DCADC6A5+28789]
+	(No symbol) [0x00007FF6DCA45B20]
+	(No symbol) [0x00007FF6DC8D8F9A]
+	(No symbol) [0x00007FF6DC8D5936]
+	(No symbol) [0x00007FF6DC8C66D9]
+	(No symbol) [0x00007FF6DC8C8448]
+	(No symbol) [0x00007FF6DC8C69E6]
+	(No symbol) [0x00007FF6DC8C6466]
+	(No symbol) [0x00007FF6DC8C612A]
+	(No symbol) [0x00007FF6DC8C3CBA]
+	(No symbol) [0x00007FF6DC8C459C]
+	(No symbol) [0x00007FF6DC8DCDEA]
+	(No symbol) [0x00007FF6DC98069E]
+	(No symbol) [0x00007FF6DC95732A]
+	(No symbol) [0x00007FF6DC97F7E3]
+	(No symbol) [0x00007FF6DC957103]
+	(No symbol) [0x00007FF6DC91FFC0]
+	(No symbol) [0x00007FF6DC921273]
+	GetHandleVerifier [0x00007FF6DCE21AED+3458237]
+	GetHandleVerifier [0x00007FF6DCE3829C+3550316]
+	GetHandleVerifier [0x00007FF6DCE2DB9D+3507565]
+	GetHandleVerifier [0x00007FF6DCBA2C6A+841274]
+	(No symbol) [0x00007FF6DCA509EF]
+	(No symbol) [0x00007FF6DCA4CB34]
+	(No symbol) [0x00007FF6DCA4CCD6]
+	(No symbol) [0x00007FF6DCA3C119]
+	BaseThreadInitThunk [0x00007FFA64ADE8D7+23]
+	RtlUserThreadStart [0x00007FFA6689C34C+44]
+
+2025-09-04 20:06:43,608 - ERROR - Teste CT_PTA_001 - FALHA: Site não estava disponível
+2025-09-05 18:45:20,153 - INFO - Iniciando teste CT_SD_001 - Login Válido SauceDemo
+2025-09-05 18:45:31,549 - INFO - Teste CT_SD_001 - SUCESSO: Login válido realizado com sucesso
+2025-09-05 18:45:35,432 - INFO - Iniciando teste CT_TI_001 - Login Válido TheInternet
+2025-09-05 18:45:40,842 - INFO - Teste CT_TI_001 - SUCESSO: Login válido realizado com sucesso
+2025-09-05 18:45:44,482 - INFO - Iniciando teste CT_OHRM_001 - Login Válido OrangeHRM
+2025-09-05 18:45:50,220 - INFO - Teste CT_OHRM_001 - SUCESSO: Login válido realizado com sucesso
+2025-09-05 18:45:53,853 - INFO - Iniciando teste CT_OHRM_002 - Login Inválido OrangeHRM (Usuário Inválido)
+2025-09-05 18:45:58,712 - INFO - Teste CT_OHRM_002 - SUCESSO: Login inválido com usuário incorreto rejeitado corretamente
+2025-09-05 18:46:02,203 - INFO - Iniciando teste CT_OHRM_003 - Login Inválido OrangeHRM (Senha Inválida)
+2025-09-05 18:46:06,573 - INFO - Teste CT_OHRM_003 - SUCESSO: Login inválido com senha incorreta rejeitado corretamente
+2025-09-05 18:46:10,353 - INFO - Iniciando teste CT_OHRM_004 - Login Inválido OrangeHRM (Ambos Inválidos)
+2025-09-05 18:46:15,647 - INFO - Teste CT_OHRM_004 - SUCESSO: Login inválido com ambos campos incorretos rejeitado corretamente
+2025-09-05 18:46:20,408 - INFO - Iniciando teste CT_OHRM_005 - Login Inválido OrangeHRM (Campos Vazios)
+2025-09-05 18:46:46,235 - ERROR - Teste CT_OHRM_005 - FALHA: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7e9be3d85+79397]
+	GetHandleVerifier [0x0x7ff7e9be3de0+79488]
+	(No symbol) [0x0x7ff7e998c0fa]
+	(No symbol) [0x0x7ff7e99e2fd6]
+	(No symbol) [0x0x7ff7e99e328c]
+	(No symbol) [0x0x7ff7e9a36537]
+	(No symbol) [0x0x7ff7e9a0b1df]
+	(No symbol) [0x0x7ff7e9a33344]
+	(No symbol) [0x0x7ff7e9a0af73]
+	(No symbol) [0x0x7ff7e99d41b1]
+	(No symbol) [0x0x7ff7e99d4f43]
+	GetHandleVerifier [0x0x7ff7e9eae1ed+3005069]
+	GetHandleVerifier [0x0x7ff7e9ea831d+2980797]
+	GetHandleVerifier [0x0x7ff7e9ec7e0d+3110573]
+	GetHandleVerifier [0x0x7ff7e9bfd6de+184190]
+	GetHandleVerifier [0x0x7ff7e9c0516f+215567]
+	GetHandleVerifier [0x0x7ff7e9bec974+115220]
+	GetHandleVerifier [0x0x7ff7e9becb29+115657]
+	GetHandleVerifier [0x0x7ff7e9bd3268+11016]
+	BaseThreadInitThunk [0x0x7ffb24c9e8d7+23]
+	RtlUserThreadStart [0x0x7ffb26f1c34c+44]
+
+2025-09-05 18:46:49,943 - INFO - Iniciando teste CT_PTA_001 - Login Válido PracticeTestAutomation
+2025-09-05 18:46:53,525 - INFO - Teste CT_PTA_001 - SUCESSO: Login válido realizado com sucesso
+2025-09-05 18:46:57,096 - INFO - Iniciando teste CT_TI_002 - Login Inválido TheInternet (Usuário Inválido)
+2025-09-05 18:47:01,604 - INFO - Teste CT_TI_002 - SUCESSO: Login inválido com usuário incorreto rejeitado corretamente
+2025-09-05 18:47:05,112 - INFO - Iniciando teste CT_TI_003 - Login Inválido TheInternet (Senha Inválida)
+2025-09-05 18:47:10,951 - INFO - Teste CT_TI_003 - SUCESSO: Login inválido com senha incorreta rejeitado corretamente
+2025-09-05 18:47:14,627 - INFO - Iniciando teste CT_TI_004 - Login Inválido TheInternet (Ambos Inválidos)
+2025-09-05 18:47:24,843 - INFO - Teste CT_TI_004 - SUCESSO: Login inválido com ambos campos incorretos rejeitado corretamente
+2025-09-05 18:47:28,492 - INFO - Iniciando teste CT_TI_005 - Login Inválido TheInternet (Campos Vazios)
+2025-09-05 18:47:32,312 - INFO - Teste CT_TI_005 - SUCESSO: Login com campos vazios rejeitado corretamente
+2025-09-05 18:47:35,878 - INFO - Iniciando teste CT_SD_002 - Login Inválido SauceDemo (Usuário Inválido)
+2025-09-05 18:47:36,758 - INFO - Teste CT_SD_002 - SUCESSO: Login inválido com usuário incorreto rejeitado corretamente
+2025-09-05 18:47:40,272 - INFO - Iniciando teste CT_SD_003 - Login Inválido SauceDemo (Senha Inválida)
+2025-09-05 18:47:41,039 - INFO - Teste CT_SD_003 - SUCESSO: Login inválido com senha incorreta rejeitado corretamente
+2025-09-05 18:47:44,758 - INFO - Iniciando teste CT_SD_004 - Login Inválido SauceDemo (Ambos Inválidos)
+2025-09-05 18:47:45,602 - INFO - Teste CT_SD_004 - SUCESSO: Login inválido com ambos campos incorretos rejeitado corretamente
+2025-09-05 18:47:49,246 - INFO - Iniciando teste CT_SD_005 - Login Inválido SauceDemo (Campos Vazios)
+2025-09-05 18:47:49,962 - INFO - Teste CT_SD_005 - SUCESSO: Login com campos vazios rejeitado corretamente
+2025-09-05 18:47:53,442 - INFO - Iniciando teste CT_PTA_002 - Login Inválido PracticeTestAutomation (Usuário Inválido)
+2025-09-05 18:47:55,592 - ERROR - Teste CT_PTA_002 - FALHA: Mensagem de erro incorreta
+assert 'Your username is invalid!' in ''
+ +  where '' = <selenium.webdriver.remote.webelement.WebElement (session="6080418ec1589095e47571a7e91e3a16", element="f.8784A42B45C2FEF25E941A6A2FA61E72.d.577634F2AF01DCC270132537E0F18CBE.e.17")>.text
+2025-09-05 18:47:59,077 - INFO - Iniciando teste CT_PTA_003 - Login Inválido PracticeTestAutomation (Senha Inválida)
+2025-09-05 18:48:01,160 - ERROR - Teste CT_PTA_003 - FALHA: Mensagem de erro incorreta
+assert 'Your password is invalid!' in ''
+ +  where '' = <selenium.webdriver.remote.webelement.WebElement (session="1c8f5220a3a4eaace9b8ffa2ff203600", element="f.B5E7EA6A2509227BCAF9BA3A4F482C0F.d.27BD701BCC4A795703AEA459617A2ECD.e.17")>.text
+2025-09-05 18:48:04,710 - INFO - Iniciando teste CT_PTA_004 - Login Inválido PracticeTestAutomation (Ambos Inválidos)
+2025-09-05 18:48:06,744 - ERROR - Teste CT_PTA_004 - FALHA: Mensagem de erro incorreta
+assert 'Your username is invalid!' in ''
+ +  where '' = <selenium.webdriver.remote.webelement.WebElement (session="f3467f829f5e46f668173b0f391158c3", element="f.4EF2A1B95DC6930EE8DFD999C6CF09AF.d.40299557F97B1FFA820010B6682BC930.e.18")>.text
+2025-09-05 18:48:10,347 - INFO - Iniciando teste CT_PTA_005 - Login Inválido PracticeTestAutomation (Campos Vazios)
+2025-09-05 18:48:12,385 - ERROR - Teste CT_PTA_005 - FALHA: Mensagem de erro incorreta
+assert 'Your username is invalid!' in ''
+ +  where '' = <selenium.webdriver.remote.webelement.WebElement (session="2bf5f5ba7420d619bcd9cfcc4a032c28", element="f.150450C8FFB40E8D23C0BF9721FB4B1F.d.8DDA0E63833F60B7A259FC34C622BBB0.e.17")>.text
+2025-09-05 18:54:29,487 - INFO - Iniciando teste CT_SD_001 - Login Válido SauceDemo
+2025-09-05 18:54:42,183 - INFO - Teste CT_SD_001 - SUCESSO: Login válido realizado com sucesso
+2025-09-05 18:54:47,753 - INFO - Iniciando teste CT_TI_001 - Login Válido TheInternet
+2025-09-05 18:54:51,805 - INFO - Teste CT_TI_001 - SUCESSO: Login válido realizado com sucesso
+2025-09-05 18:54:56,895 - INFO - Iniciando teste CT_OHRM_001 - Login Válido OrangeHRM
+2025-09-05 18:55:02,971 - INFO - Teste CT_OHRM_001 - SUCESSO: Login válido realizado com sucesso
+2025-09-05 18:55:07,818 - INFO - Iniciando teste CT_OHRM_002 - Login Inválido OrangeHRM (Usuário Inválido)
+2025-09-05 18:55:12,886 - INFO - Teste CT_OHRM_002 - SUCESSO: Login inválido com usuário incorreto rejeitado corretamente
+2025-09-05 18:55:17,368 - INFO - Iniciando teste CT_OHRM_003 - Login Inválido OrangeHRM (Senha Inválida)
+2025-09-05 18:55:22,862 - INFO - Teste CT_OHRM_003 - SUCESSO: Login inválido com senha incorreta rejeitado corretamente
+2025-09-05 18:55:27,864 - INFO - Iniciando teste CT_OHRM_004 - Login Inválido OrangeHRM (Ambos Inválidos)
+2025-09-05 18:55:32,924 - INFO - Teste CT_OHRM_004 - SUCESSO: Login inválido com ambos campos incorretos rejeitado corretamente
+2025-09-05 18:55:37,570 - INFO - Iniciando teste CT_OHRM_005 - Login Inválido OrangeHRM (Campos Vazios)
+2025-09-05 18:56:02,713 - ERROR - Teste CT_OHRM_005 - FALHA: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff74b9e3d85+79397]
+	GetHandleVerifier [0x0x7ff74b9e3de0+79488]
+	(No symbol) [0x0x7ff74b78c0fa]
+	(No symbol) [0x0x7ff74b7e2fd6]
+	(No symbol) [0x0x7ff74b7e328c]
+	(No symbol) [0x0x7ff74b836537]
+	(No symbol) [0x0x7ff74b80b1df]
+	(No symbol) [0x0x7ff74b833344]
+	(No symbol) [0x0x7ff74b80af73]
+	(No symbol) [0x0x7ff74b7d41b1]
+	(No symbol) [0x0x7ff74b7d4f43]
+	GetHandleVerifier [0x0x7ff74bcae1ed+3005069]
+	GetHandleVerifier [0x0x7ff74bca831d+2980797]
+	GetHandleVerifier [0x0x7ff74bcc7e0d+3110573]
+	GetHandleVerifier [0x0x7ff74b9fd6de+184190]
+	GetHandleVerifier [0x0x7ff74ba0516f+215567]
+	GetHandleVerifier [0x0x7ff74b9ec974+115220]
+	GetHandleVerifier [0x0x7ff74b9ecb29+115657]
+	GetHandleVerifier [0x0x7ff74b9d3268+11016]
+	BaseThreadInitThunk [0x0x7ff98659e8d7+23]
+	RtlUserThreadStart [0x0x7ff9866bc34c+44]
+
+2025-09-05 18:56:08,186 - INFO - Iniciando teste CT_PTA_001 - Login Válido PracticeTestAutomation
+2025-09-05 18:56:12,119 - INFO - Teste CT_PTA_001 - SUCESSO: Login válido realizado com sucesso
+2025-09-05 18:56:16,886 - INFO - Iniciando teste CT_TI_002 - Login Inválido TheInternet (Usuário Inválido)
+2025-09-05 18:56:20,939 - INFO - Teste CT_TI_002 - SUCESSO: Login inválido com usuário incorreto rejeitado corretamente
+2025-09-05 18:56:25,830 - INFO - Iniciando teste CT_TI_003 - Login Inválido TheInternet (Senha Inválida)
+2025-09-05 18:56:29,680 - INFO - Teste CT_TI_003 - SUCESSO: Login inválido com senha incorreta rejeitado corretamente
+2025-09-05 18:56:34,238 - INFO - Iniciando teste CT_TI_004 - Login Inválido TheInternet (Ambos Inválidos)
+2025-09-05 18:56:37,443 - INFO - Teste CT_TI_004 - SUCESSO: Login inválido com ambos campos incorretos rejeitado corretamente
+2025-09-05 18:56:41,521 - INFO - Iniciando teste CT_TI_005 - Login Inválido TheInternet (Campos Vazios)
+2025-09-05 18:56:44,801 - INFO - Teste CT_TI_005 - SUCESSO: Login com campos vazios rejeitado corretamente
+2025-09-05 18:56:49,329 - INFO - Iniciando teste CT_SD_002 - Login Inválido SauceDemo (Usuário Inválido)
+2025-09-05 18:56:50,744 - INFO - Teste CT_SD_002 - SUCESSO: Login inválido com usuário incorreto rejeitado corretamente
+2025-09-05 18:56:54,819 - INFO - Iniciando teste CT_SD_003 - Login Inválido SauceDemo (Senha Inválida)
+2025-09-05 18:56:56,223 - INFO - Teste CT_SD_003 - SUCESSO: Login inválido com senha incorreta rejeitado corretamente
+2025-09-05 18:57:00,598 - INFO - Iniciando teste CT_SD_004 - Login Inválido SauceDemo (Ambos Inválidos)
+2025-09-05 18:57:02,182 - INFO - Teste CT_SD_004 - SUCESSO: Login inválido com ambos campos incorretos rejeitado corretamente
+2025-09-05 18:57:06,638 - INFO - Iniciando teste CT_SD_005 - Login Inválido SauceDemo (Campos Vazios)
+2025-09-05 18:57:08,097 - INFO - Teste CT_SD_005 - SUCESSO: Login com campos vazios rejeitado corretamente
+2025-09-05 18:57:12,364 - INFO - Iniciando teste CT_PTA_002 - Login Inválido PracticeTestAutomation (Usuário Inválido)
+2025-09-05 18:57:15,020 - ERROR - Teste CT_PTA_002 - FALHA: Mensagem de erro incorreta
+assert 'Your username is invalid!' in ''
+ +  where '' = <selenium.webdriver.remote.webelement.WebElement (session="c111b60649545578645f66e23c0dca7b", element="f.2241A29870318783994CA9BF0B803378.d.933C58AC5C6E1765450BF16FE1E23427.e.30")>.text
+2025-09-05 18:57:19,425 - INFO - Iniciando teste CT_PTA_003 - Login Inválido PracticeTestAutomation (Senha Inválida)
+2025-09-05 18:57:22,473 - INFO - Teste CT_PTA_003 - SUCESSO: Login inválido com senha incorreta rejeitado corretamente
+2025-09-05 18:57:27,328 - INFO - Iniciando teste CT_PTA_004 - Login Inválido PracticeTestAutomation (Ambos Inválidos)
+2025-09-05 18:57:30,810 - INFO - Teste CT_PTA_004 - SUCESSO: Login inválido com ambos campos incorretos rejeitado corretamente
+2025-09-05 18:57:35,715 - INFO - Iniciando teste CT_PTA_005 - Login Inválido PracticeTestAutomation (Campos Vazios)
+2025-09-05 18:57:38,846 - INFO - Teste CT_PTA_005 - SUCESSO: Login com campos vazios rejeitado corretamente
